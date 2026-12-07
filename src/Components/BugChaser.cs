@@ -10,14 +10,22 @@ namespace Aspenlaub.Net.GitHub.CSharp.Krus.Components;
 
 public class BugChaser : IBugChaser {
     public void MakeChaseLogEntry(string s) {
+        bool entryMade = false;
         Wait.Until(() => {
             try {
                 TryMakeChaseLogEntry(s);
+                entryMade = true;
                 return true;
             } catch {
                 return false;
             }
         }, TimeSpan.FromMinutes(1));
+
+        if (entryMade) {
+            return;
+        }
+
+        throw new Exception("Could not make chase log entry: " + s);
     }
 
 
