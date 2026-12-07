@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Krus.csproj" />
+  <Project Path="Test/Krus.Test.csproj" />
+</Solution>
