@@ -16,12 +16,12 @@
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|AnyCPU'" />
   <ItemGroup>
-    <PackageReference Include="Seoa" Version="2.0.2693.497" />
-  </ItemGroup>
-  <ItemGroup>
     <ProjectReference Include="..\Krus.csproj" />
   </ItemGroup>
   <ItemGroup>
     <Using Include="Microsoft.VisualStudio.TestTools.UnitTesting" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Seoa" Version="2.0.2714.501" />
   </ItemGroup>
 </Project>
